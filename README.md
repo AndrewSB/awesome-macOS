@@ -48,6 +48,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [Nocturne](https://github.com/dotcomjack/nocturne) - Makes the menu bar clock unreadable so it stops telling you how late it is, using one Apple preference key and no private APIs. :large_orange_diamond:
 - [ItsPaint](https://github.com/joshlin2201/itspaint) - MS Paint for the Mac: a free, native paint and screenshot markup app with no network code at all. :large_orange_diamond:
 - [LightTable](https://github.com/reville/lighttable-digital-darkroom) - A digital darkroom and RAW developer with physically modelled film stock simulation, and a GPU render core written in Rust.
+- [AudioSmith](https://github.com/hehehai/AudioSmith) - Free, open-source native macOS app for local-first AI text-to-speech on Apple Silicon (no cloud, no subscription). ([Website](https://actnow.dev/audiosmith))
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - [OmniMac](https://github.com/BySergiMM/OmniMac) - Dynamic Island for any Mac (notch or not) plus ten more utilities in one lightweight menu bar app: keep-awake, ⌘Tab by windows, window shortcuts, clipboard history, per-app volume and equaliser, performance monitor, OCR and app cleaner. :large_orange_diamond:
 
