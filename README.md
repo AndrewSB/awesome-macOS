@@ -50,6 +50,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [LightTable](https://github.com/reville/lighttable-digital-darkroom) - A digital darkroom and RAW developer with physically modelled film stock simulation, and a GPU render core written in Rust.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - [OmniMac](https://github.com/BySergiMM/OmniMac) - Dynamic Island for any Mac (notch or not) plus ten more utilities in one lightweight menu bar app: keep-awake, ⌘Tab by windows, window shortcuts, clipboard history, per-app volume and equaliser, performance monitor, OCR and app cleaner. :large_orange_diamond:
+- [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace that transcribes recordings with speaker labels, OCRs scans and searches notes on your Mac, returning passages that cite the page, paragraph or audio timestamp they came from. Questions need a model you configure, and a local Ollama endpoint keeps them on the device.
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
