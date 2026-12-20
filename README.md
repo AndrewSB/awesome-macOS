@@ -57,8 +57,8 @@ _Note: 🔶 denotes projects written in Swift._
 
 ## License
 <a rel="license" href="http://creativecommons.org/publicdomain/mark/1.0/">
-  <img src="http://i.creativecommons.org/p/mark/1.0/88x31.png"
-    style="border-style: none;" alt="Public Domain Mark" />
+<img src="http://i.creativecommons.org/p/mark/1.0/88x31.png"
+style="border-style: none;" alt="Public Domain Mark" />
 </a>
 
 To the extent possible under law, [Andrew Breckenridge](http://github.com/AndrewSB) has waived all copyright and related or neighboring rights to this work.
