@@ -50,14 +50,15 @@ _Note: 🔶 denotes projects written in Swift._
 - [LightTable](https://github.com/reville/lighttable-digital-darkroom) - A digital darkroom and RAW developer with physically modelled film stock simulation, and a GPU render core written in Rust.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - [OmniMac](https://github.com/BySergiMM/OmniMac) - Dynamic Island for any Mac (notch or not) plus ten more utilities in one lightweight menu bar app: keep-awake, ⌘Tab by windows, window shortcuts, clipboard history, per-app volume and equaliser, performance monitor, OCR and app cleaner. :large_orange_diamond:
+- [Notchi](https://github.com/cyrus-cai/notchi) - Local-first personal AI for Mac that brings chat, web search, and connected apps (50+ connectors) into one conversation from the Mac notch/menu bar, supporting both managed models and BYOK. Chats are stored on the Mac; inference goes to the chosen model provider. Free, open source (MIT). :large_orange_diamond:
 
 ## Contributing
-[See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
+[See the guide](https://github.com/AndrewSB/awesome-macOS/blob/master/CONTRIBUTING.md).
 
 ## License
-<a rel="license" href="http://creativecommons.org/publicdomain/mark/1.0/">
-<img src="http://i.creativecommons.org/p/mark/1.0/88x31.png"
-     style="border-style: none;" alt="Public Domain Mark" />
+<a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
+  <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc.svg"
+    style="border-style: none; height: 31px; width: 88px;" />
 </a>
 
 To the extent possible under law, [Andrew Breckenridge](http://github.com/AndrewSB) has waived all copyright and related or neighboring rights to this work.
