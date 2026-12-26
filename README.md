@@ -65,6 +65,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [Mole](https://github.com/tw93/Mole) - Deep clean caches and app leftovers, uninstall apps, analyze disk usage and monitor your Mac from the terminal.
 - [Pake](https://github.com/tw93/Pake) - Turn any webpage into a lightweight desktop app with one command, built on Tauri and the system web view.
 - [Stenografista](https://github.com/pantafive/stenografista) - Records calls, transcribes them, tells speakers apart and writes a summary on your Mac, with a local MCP server for AI assistants. :large_orange_diamond:
+- [CablePeek](https://github.com/diegobruegger-prog/cablepeek) - Shows the real USB-C connection speed and charger wattage in a small card next to the port you plug into, with an eject button for drives. :large_orange_diamond:
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
