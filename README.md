@@ -68,6 +68,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [CablePeek](https://github.com/diegobruegger-prog/cablepeek) - Shows the real USB-C connection speed and charger wattage in a small card next to the port you plug into, with an eject button for drives. :large_orange_diamond:
 - [Kapitsa](https://github.com/nace-ai/kapitsa) - Native LLM inference engine for Apple silicon Macs, with OpenAI- and Anthropic-compatible APIs.
 - [MiaoYan](https://github.com/tw93/MiaoYan) - Lightweight Markdown notebook that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and slides. 🔶
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Free open-source VPN and free proxies for macOS and other platforms.
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
