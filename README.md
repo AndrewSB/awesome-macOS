@@ -51,6 +51,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - [OmniMac](https://github.com/BySergiMM/OmniMac) - Dynamic Island for any Mac (notch or not) plus ten more utilities in one lightweight menu bar app: keep-awake, ⌘Tab by windows, window shortcuts, clipboard history, per-app volume and equaliser, performance monitor, OCR and app cleaner. :large_orange_diamond:
 - [uvim](https://github.com/celve/uvim) - System-wide Vim mode for macOS text fields, with operators, motions, counts, registers, search, and dot repeat. :large_orange_diamond:
+- [Toaster](https://github.com/StopBanning/toaster) - Listens to whatever your Mac is playing and writes its beat, bass line and chords out live as Strudel code, with visuals; X rebuilds the song as code that plays its own sounds.
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
