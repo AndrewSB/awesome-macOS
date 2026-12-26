@@ -57,6 +57,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [Meet Float](https://github.com/chdominguez/meet-float) - Always-on-top floating window with call controls for Google Meet in Safari. :large_orange_diamond:
 - [DockTwin](https://github.com/docktwin356/DockTwin) - Free, open-source mirror of the macOS Dock on a second screen, with Liquid Glass, magnification and touch monitor support. :large_orange_diamond:
 - [neatly](https://github.com/alpozaydin/neatly) - AI file renamer that gives downloads, screenshots and photos clear names by their content, on-device with Apple Intelligence. :large_orange_diamond:
+- [IdleScreen](https://github.com/CodesWhat/idlescreen) - Screen saver that draws procedural scenes or a live camera as animated characters. :large_orange_diamond:
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
