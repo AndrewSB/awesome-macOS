@@ -60,6 +60,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [IdleScreen](https://github.com/CodesWhat/idlescreen) - Screen saver that draws procedural scenes or a live camera as animated characters. :large_orange_diamond:
 - [Hey Mac](https://github.com/iharshitmaurya/HeyMac) - On-device face unlock for the Mac lock screen and privacy locks for selected apps. :large_orange_diamond:
 - [Fader](https://github.com/pantafive/fader) - Menu bar mixer that switches the output device, sets volume per app and plays to several devices at once. :large_orange_diamond:
+- [Louppe](https://github.com/murlexander/louppe-media-culler) - Photo and video sorter that opens JPEG, RAW, and video folders in place, lets you pick keepers with the keyboard, and copies them out. :large_orange_diamond:
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
