@@ -62,6 +62,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [Fader](https://github.com/pantafive/fader) - Menu bar mixer that switches the output device, sets volume per app and plays to several devices at once. :large_orange_diamond:
 - [Louppe](https://github.com/murlexander/louppe-media-culler) - Photo and video sorter that opens JPEG, RAW, and video folders in place, lets you pick keepers with the keyboard, and copies them out. :large_orange_diamond:
 - [Paperwing](https://github.com/rohanvijaykumar/paperwing) - Offline PDF editor for editing text and images, signing, forms, OCR, redaction, compression, and Office conversion.
+- [Mole](https://github.com/tw93/Mole) - Deep clean caches and app leftovers, uninstall apps, analyze disk usage and monitor your Mac from the terminal.
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
