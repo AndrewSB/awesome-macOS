@@ -52,6 +52,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [OmniMac](https://github.com/BySergiMM/OmniMac) - Dynamic Island for any Mac (notch or not) plus ten more utilities in one lightweight menu bar app: keep-awake, ⌘Tab by windows, window shortcuts, clipboard history, per-app volume and equaliser, performance monitor, OCR and app cleaner. :large_orange_diamond:
 - [uvim](https://github.com/celve/uvim) - System-wide Vim mode for macOS text fields, with operators, motions, counts, registers, search, and dot repeat. :large_orange_diamond:
 - [Toaster](https://github.com/StopBanning/toaster) - Listens to whatever your Mac is playing and writes its beat, bass line and chords out live as Strudel code, with visuals; X rebuilds the song as code that plays its own sounds.
+- [Swivel](https://github.com/jonathanlotan/Swivel) - Offline file converter: tap a key mid-drag and drop files on a wheel to convert, crop, compress or share them. :large_orange_diamond:
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
