@@ -64,6 +64,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [Paperwing](https://github.com/rohanvijaykumar/paperwing) - Offline PDF editor for editing text and images, signing, forms, OCR, redaction, compression, and Office conversion.
 - [Mole](https://github.com/tw93/Mole) - Deep clean caches and app leftovers, uninstall apps, analyze disk usage and monitor your Mac from the terminal.
 - [Pake](https://github.com/tw93/Pake) - Turn any webpage into a lightweight desktop app with one command, built on Tauri and the system web view.
+- [Stenografista](https://github.com/pantafive/stenografista) - Records calls, transcribes them, tells speakers apart and writes a summary on your Mac, with a local MCP server for AI assistants. :large_orange_diamond:
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
