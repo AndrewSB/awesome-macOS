@@ -50,6 +50,24 @@ _Note: 🔶 denotes projects written in Swift._
 - [LightTable](https://github.com/reville/lighttable-digital-darkroom) - A digital darkroom and RAW developer with physically modelled film stock simulation, and a GPU render core written in Rust.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - [OmniMac](https://github.com/BySergiMM/OmniMac) - Dynamic Island for any Mac (notch or not) plus ten more utilities in one lightweight menu bar app: keep-awake, ⌘Tab by windows, window shortcuts, clipboard history, per-app volume and equaliser, performance monitor, OCR and app cleaner. :large_orange_diamond:
+- [uvim](https://github.com/celve/uvim) - System-wide Vim mode for macOS text fields, with operators, motions, counts, registers, search, and dot repeat. :large_orange_diamond:
+- [Toaster](https://github.com/StopBanning/toaster) - Listens to whatever your Mac is playing and writes its beat, bass line and chords out live as Strudel code, with visuals; X rebuilds the song as code that plays its own sounds.
+- [Swivel](https://github.com/jonathanlotan/Swivel) - Offline file converter: tap a key mid-drag and drop files on a wheel to convert, crop, compress or share them. :large_orange_diamond:
+- [DisplayLatch](https://github.com/Hitesh-Sisara/DisplayLatch) - Menu bar app that controls external monitor brightness over DDC, reconnects monitors that stay black after sleep and disconnects displays without unplugging. :large_orange_diamond:
+- [Meet Float](https://github.com/chdominguez/meet-float) - Always-on-top floating window with call controls for Google Meet in Safari. :large_orange_diamond:
+- [DockTwin](https://github.com/docktwin356/DockTwin) - Free, open-source mirror of the macOS Dock on a second screen, with Liquid Glass, magnification and touch monitor support. :large_orange_diamond:
+- [neatly](https://github.com/alpozaydin/neatly) - AI file renamer that gives downloads, screenshots and photos clear names by their content, on-device with Apple Intelligence. :large_orange_diamond:
+- [IdleScreen](https://github.com/CodesWhat/idlescreen) - Screen saver that draws procedural scenes or a live camera as animated characters. :large_orange_diamond:
+- [Hey Mac](https://github.com/iharshitmaurya/HeyMac) - On-device face unlock for the Mac lock screen and privacy locks for selected apps. :large_orange_diamond:
+- [Fader](https://github.com/pantafive/fader) - Menu bar mixer that switches the output device, sets volume per app and plays to several devices at once. :large_orange_diamond:
+- [Louppe](https://github.com/murlexander/louppe-media-culler) - Photo and video sorter that opens JPEG, RAW, and video folders in place, lets you pick keepers with the keyboard, and copies them out. :large_orange_diamond:
+- [Paperwing](https://github.com/rohanvijaykumar/paperwing) - Offline PDF editor for editing text and images, signing, forms, OCR, redaction, compression, and Office conversion.
+- [Mole](https://github.com/tw93/Mole) - Deep clean caches and app leftovers, uninstall apps, analyze disk usage and monitor your Mac from the terminal.
+- [Pake](https://github.com/tw93/Pake) - Turn any webpage into a lightweight desktop app with one command, built on Tauri and the system web view.
+- [Stenografista](https://github.com/pantafive/stenografista) - Records calls, transcribes them, tells speakers apart and writes a summary on your Mac, with a local MCP server for AI assistants. :large_orange_diamond:
+- [CablePeek](https://github.com/diegobruegger-prog/cablepeek) - Shows the real USB-C connection speed and charger wattage in a small card next to the port you plug into, with an eject button for drives. :large_orange_diamond:
+- [Kapitsa](https://github.com/nace-ai/kapitsa) - Native LLM inference engine for Apple silicon Macs, with OpenAI- and Anthropic-compatible APIs.
+- [MiaoYan](https://github.com/tw93/MiaoYan) - Lightweight Markdown notebook that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and slides. 🔶
 - [Seawall](https://github.com/NikOneZ1/seawall) - Native menu bar blocker for distracting websites, apps and parts of sites like YouTube Shorts. :large_orange_diamond:
 
 ## Contributing
