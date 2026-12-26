@@ -58,6 +58,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [DockTwin](https://github.com/docktwin356/DockTwin) - Free, open-source mirror of the macOS Dock on a second screen, with Liquid Glass, magnification and touch monitor support. :large_orange_diamond:
 - [neatly](https://github.com/alpozaydin/neatly) - AI file renamer that gives downloads, screenshots and photos clear names by their content, on-device with Apple Intelligence. :large_orange_diamond:
 - [IdleScreen](https://github.com/CodesWhat/idlescreen) - Screen saver that draws procedural scenes or a live camera as animated characters. :large_orange_diamond:
+- [Hey Mac](https://github.com/iharshitmaurya/HeyMac) - On-device face unlock for the Mac lock screen and privacy locks for selected apps. :large_orange_diamond:
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
