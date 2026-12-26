@@ -55,6 +55,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [Swivel](https://github.com/jonathanlotan/Swivel) - Offline file converter: tap a key mid-drag and drop files on a wheel to convert, crop, compress or share them. :large_orange_diamond:
 - [DisplayLatch](https://github.com/Hitesh-Sisara/DisplayLatch) - Menu bar app that controls external monitor brightness over DDC, reconnects monitors that stay black after sleep and disconnects displays without unplugging. :large_orange_diamond:
 - [Meet Float](https://github.com/chdominguez/meet-float) - Always-on-top floating window with call controls for Google Meet in Safari. :large_orange_diamond:
+- [DockTwin](https://github.com/docktwin356/DockTwin) - Free, open-source mirror of the macOS Dock on a second screen, with Liquid Glass, magnification and touch monitor support. :large_orange_diamond:
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
