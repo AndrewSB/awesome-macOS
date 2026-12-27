@@ -68,6 +68,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [CablePeek](https://github.com/diegobruegger-prog/cablepeek) - Shows the real USB-C connection speed and charger wattage in a small card next to the port you plug into, with an eject button for drives. :large_orange_diamond:
 - [Kapitsa](https://github.com/nace-ai/kapitsa) - Native LLM inference engine for Apple silicon Macs, with OpenAI- and Anthropic-compatible APIs.
 - [MiaoYan](https://github.com/tw93/MiaoYan) - Lightweight Markdown notebook that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and slides. 🔶
+- [Inquiline Native](https://github.com/inquiline-app/inquiline-native) - Installs Google's desktop Android 17 next to macOS on Macs with M1 to M6, without a virtual machine. :large_orange_diamond:
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
