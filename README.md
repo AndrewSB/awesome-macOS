@@ -69,6 +69,8 @@ _Note: 🔶 denotes projects written in Swift._
 - [Kapitsa](https://github.com/nace-ai/kapitsa) - Native LLM inference engine for Apple silicon Macs, with OpenAI- and Anthropic-compatible APIs.
 - [MiaoYan](https://github.com/tw93/MiaoYan) - Lightweight Markdown notebook that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and slides. 🔶
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source macOS Desktop hub and MCP server uniting 15+ AI coding agents and human developers in shared chat rooms with local SQLite sync.
+
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
 
