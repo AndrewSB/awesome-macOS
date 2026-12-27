@@ -70,6 +70,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [MiaoYan](https://github.com/tw93/MiaoYan) - Lightweight Markdown notebook that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and slides. 🔶
 - [Holeberry](https://github.com/pedrovieira/Holeberry) - Menu bar app that controls Pi-hole and unblocks the site in the current browser tab. :large_orange_diamond:
 - [Selkie](https://github.com/Yvsleyen00941/Selkie) - Turns the edges of the trackpad into volume and brightness sliders while you hold a key, with four buttons along the top. :large_orange_diamond:
+- [byper](https://github.com/Unnidentified/byper) - True charge bypass and battery toolkit for Apple Silicon MacBooks, with a menu bar app and CLI. Requires partly disabling System Integrity Protection. :large_orange_diamond:
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
