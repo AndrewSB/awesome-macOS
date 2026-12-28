@@ -33,13 +33,11 @@ _Note: 🔶 denotes projects written in Swift._
 - [Sonora](https://github.com/sonoramac/Sonora) - A minimal, beautifully designed music player for OS X.
 - [Bind](https://github.com/almonk/bind) - A design tool for interfaces.
 - [Sequel Pro](https://github.com/sequelpro/sequelpro) - MySQL database management for OS X.
-- [gInbox](https://github.com/chenasraf/gInbox) - A Mac wrapper for Inbox by Gmail. 🔶
 - [Hacky for Mac](https://github.com/eliaskg/Hacky) - Hacky for Mac provides browsing Hacker News in a clean and minimalistic way.
 - [teleport](https://github.com/abyssoft/teleport) - teleport lets you use a single mouse and keyboard to control several Macs.
 - [Lantern](https://github.com/BurntCaramel/Lantern) - A dedicated tool for website auditing and crawling. 🔶
 - [Clocker](https://github.com/Abhishaker17/Clocker) - A menubar utility for keeping track of your friends/colleagues in different timezones.
 - [2FHey](https://github.com/SoFriendly/2fhey) - iMessage AutoFill For Any Browser. Auto-copy 2FA & OTP codes into Firefox & Google Chrome
-- [Agent Island](https://github.com/tristan666666/agent-island) - Native menu bar companion for Claude, Codex, Antigravity, and Grok session status, plus provider usage tracking with Cursor support. 🔶
 - [Pesty](https://github.com/momenbasel/pesty) - A native SwiftUI clipboard manager with a slide-up, color-coded clipboard strip, pinboards, instant search, and keyboard-driven pasting. 🔶
 - [Core-Monitor](https://github.com/offyotto/Core-Monitor) - Native Apple Silicon system monitor with dashboard and menu bar views, hardware metrics, and optional fan control. :large_orange_diamond:
 - [Dusty](https://github.com/yagcioglutoprak/dusty) - A free, open-source macOS menu-bar disk cleaner with preview-first, allowlist-based cleanup. :large_orange_diamond:
@@ -50,7 +48,28 @@ _Note: 🔶 denotes projects written in Swift._
 - [LightTable](https://github.com/reville/lighttable-digital-darkroom) - A digital darkroom and RAW developer with physically modelled film stock simulation, and a GPU render core written in Rust.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - [OmniMac](https://github.com/BySergiMM/OmniMac) - Dynamic Island for any Mac (notch or not) plus ten more utilities in one lightweight menu bar app: keep-awake, ⌘Tab by windows, window shortcuts, clipboard history, per-app volume and equaliser, performance monitor, OCR and app cleaner. :large_orange_diamond:
-- [Glim](https://github.com/NeoPanic/Glim) - Free, open-source file viewer for Markdown, PDFs, images, JSON, CSV and source code on Apple Silicon and Intel Macs.
+- [uvim](https://github.com/celve/uvim) - System-wide Vim mode for macOS text fields, with operators, motions, counts, registers, search, and dot repeat. :large_orange_diamond:
+- [Toaster](https://github.com/StopBanning/toaster) - Listens to whatever your Mac is playing and writes its beat, bass line and chords out live as Strudel code, with visuals; X rebuilds the song as code that plays its own sounds.
+- [Swivel](https://github.com/jonathanlotan/Swivel) - Offline file converter: tap a key mid-drag and drop files on a wheel to convert, crop, compress or share them. :large_orange_diamond:
+- [DisplayLatch](https://github.com/Hitesh-Sisara/DisplayLatch) - Menu bar app that controls external monitor brightness over DDC, reconnects monitors that stay black after sleep and disconnects displays without unplugging. :large_orange_diamond:
+- [Meet Float](https://github.com/chdominguez/meet-float) - Always-on-top floating window with call controls for Google Meet in Safari. :large_orange_diamond:
+- [DockTwin](https://github.com/docktwin356/DockTwin) - Free, open-source mirror of the macOS Dock on a second screen, with Liquid Glass, magnification and touch monitor support. :large_orange_diamond:
+- [neatly](https://github.com/alpozaydin/neatly) - AI file renamer that gives downloads, screenshots and photos clear names by their content, on-device with Apple Intelligence. :large_orange_diamond:
+- [IdleScreen](https://github.com/CodesWhat/idlescreen) - Screen saver that draws procedural scenes or a live camera as animated characters. :large_orange_diamond:
+- [Hey Mac](https://github.com/iharshitmaurya/HeyMac) - On-device face unlock for the Mac lock screen and privacy locks for selected apps. :large_orange_diamond:
+- [Fader](https://github.com/pantafive/fader) - Menu bar mixer that switches the output device, sets volume per app and plays to several devices at once. :large_orange_diamond:
+- [Louppe](https://github.com/murlexander/louppe-media-culler) - Photo and video sorter that opens JPEG, RAW, and video folders in place, lets you pick keepers with the keyboard, and copies them out. :large_orange_diamond:
+- [Paperwing](https://github.com/rohanvijaykumar/paperwing) - Offline PDF editor for editing text and images, signing, forms, OCR, redaction, compression, and Office conversion.
+- [Mole](https://github.com/tw93/Mole) - Deep clean caches and app leftovers, uninstall apps, analyze disk usage and monitor your Mac from the terminal.
+- [Pake](https://github.com/tw93/Pake) - Turn any webpage into a lightweight desktop app with one command, built on Tauri and the system web view.
+- [Stenografista](https://github.com/pantafive/stenografista) - Records calls, transcribes them, tells speakers apart and writes a summary on your Mac, with a local MCP server for AI assistants. :large_orange_diamond:
+- [CablePeek](https://github.com/diegobruegger-prog/cablepeek) - Shows the real USB-C connection speed and charger wattage in a small card next to the port you plug into, with an eject button for drives. :large_orange_diamond:
+- [Kapitsa](https://github.com/nace-ai/kapitsa) - Native LLM inference engine for Apple silicon Macs, with OpenAI- and Anthropic-compatible APIs.
+- [MiaoYan](https://github.com/tw93/MiaoYan) - Lightweight Markdown notebook that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and slides. 🔶
+- [Holeberry](https://github.com/pedrovieira/Holeberry) - Menu bar app that controls Pi-hole and unblocks the site in the current browser tab. :large_orange_diamond:
+- [Selkie](https://github.com/Yvsleyen00941/Selkie) - Turns the edges of the trackpad into volume and brightness sliders while you hold a key, with four buttons along the top. :large_orange_diamond:
+- [byper](https://github.com/Unnidentified/byper) - True charge bypass and battery toolkit for Apple Silicon MacBooks, with a menu bar app and CLI. Requires partly disabling System Integrity Protection. :large_orange_diamond:
+- [Glim](https://github.com/glimapp/glim) - Free, open-source file viewer for Markdown, PDFs, images, JSON, CSV and source code on Apple Silicon and Intel Macs.
 
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
