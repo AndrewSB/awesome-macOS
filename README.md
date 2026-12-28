@@ -70,6 +70,8 @@ _Note: 🔶 denotes projects written in Swift._
 - [Selkie](https://github.com/Yvsleyen00941/Selkie) - Turns the edges of the trackpad into volume and brightness sliders while you hold a key, with four buttons along the top. :large_orange_diamond:
 - [byper](https://github.com/Unnidentified/byper) - True charge bypass and battery toolkit for Apple Silicon MacBooks, with a menu bar app and CLI. Requires partly disabling System Integrity Protection. :large_orange_diamond:
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source macOS Desktop hub and MCP server uniting 15+ AI coding agents and human developers in shared chat rooms with local SQLite sync.
+
 ## Contributing
 [See the guide](https://github.com/AndrewSB/awesome-osx/blob/master/CONTRIBUTING.md)
 
