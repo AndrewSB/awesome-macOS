@@ -66,6 +66,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [CablePeek](https://github.com/diegobruegger-prog/cablepeek) - Shows the real USB-C connection speed and charger wattage in a small card next to the port you plug into, with an eject button for drives. :large_orange_diamond:
 - [Kapitsa](https://github.com/nace-ai/kapitsa) - Native LLM inference engine for Apple silicon Macs, with OpenAI- and Anthropic-compatible APIs.
 - [MiaoYan](https://github.com/tw93/MiaoYan) - Lightweight Markdown notebook that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and slides. 🔶
+- [Papiro](https://github.com/jpdominguez/papiro) - Menu bar app that makes the screen look like paper with tints, grayscale and grain, on a schedule. :large_orange_diamond:
 - [Holeberry](https://github.com/pedrovieira/Holeberry) - Menu bar app that controls Pi-hole and unblocks the site in the current browser tab. :large_orange_diamond:
 - [Selkie](https://github.com/Yvsleyen00941/Selkie) - Turns the edges of the trackpad into volume and brightness sliders while you hold a key, with four buttons along the top. :large_orange_diamond:
 - [byper](https://github.com/Unnidentified/byper) - True charge bypass and battery toolkit for Apple Silicon MacBooks, with a menu bar app and CLI. Requires partly disabling System Integrity Protection. :large_orange_diamond:
