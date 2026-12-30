@@ -17,6 +17,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [AdaptiveSpaceItem](https://github.com/recisio/AdaptiveSpaceItem) - A NSToolbarItem which will create space to center the next toolbar item . 🔶
 - [SwiftyUtils](https://github.com/tbaranes/swiftyutils) - All the reusable code that we need in each project. 🔶
 - [SwiftlyExt](https://github.com/khoiln/swiftlyext) - SwiftlyExt is a set of useful extensions for Swift 3 standard classes and types. 🔶
+- [VoiceComposer](https://github.com/ivan-magda/swift-voice-composer) - Message composer for AppKit and SwiftUI apps where you can dictate a message and have on-device AI proofread it. :large_orange_diamond:
 
 
 ### Apps
