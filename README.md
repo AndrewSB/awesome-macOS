@@ -17,6 +17,7 @@ _Note: 🔶 denotes projects written in Swift._
 - [AdaptiveSpaceItem](https://github.com/recisio/AdaptiveSpaceItem) - A NSToolbarItem which will create space to center the next toolbar item . 🔶
 - [SwiftyUtils](https://github.com/tbaranes/swiftyutils) - All the reusable code that we need in each project. 🔶
 - [SwiftlyExt](https://github.com/khoiln/swiftlyext) - SwiftlyExt is a set of useful extensions for Swift 3 standard classes and types. 🔶
+- [ScrollCadence](https://github.com/coderpan/ScrollCadence) - Pure-Swift diagnostics package for comparing AppKit scroll-event timestamps against handler arrival timing on 60 Hz and 120 Hz trackpad pipelines. :large_orange_diamond:
 
 
 ### Apps
